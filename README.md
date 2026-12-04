@@ -37,3 +37,8 @@ The workflow in `.github/workflows/ci.yml` runs on every push and pull
 request to `main`. It installs the requirements, runs `pytest`, runs the
 script, checks that the processed file has no duplicates, and then commits
 the updated `data/processed_dataset.csv` back to the repository.
+
+## Google Colab
+
+Open the notebook in Colab:
+https://colab.research.google.com/github/zhiying1597/MRTB2173-Activity-3.2/blob/main/notebooks/ci_cd_duplicate.ipynb
